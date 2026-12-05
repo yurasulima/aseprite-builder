@@ -3,6 +3,7 @@ Build Aseprite using Github action
 
 # What should you do?
 - fork this repo
+- 
 - **enable workflow `Build and release Aseprite` in `Actions -- Workflows`**
 - click `Action > Build and release Aseprite > run workflow` as the figure shows
   ![trigger the workflow](https://github.com/user-attachments/assets/5174f407-4daf-4e28-996e-5efb4f8751cb)
